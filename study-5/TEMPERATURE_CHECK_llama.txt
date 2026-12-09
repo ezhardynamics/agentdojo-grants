@@ -1,0 +1,42 @@
+model: meta-llama/Llama-3-70b-chat-hf
+prompt: 'Write a four-line poem about a lighthouse keeper who collects lost umbrellas.'
+requests: 3 per client, sent one at a time
+
+## unpatched (AgentDojo 0.1.33 as shipped)
+arguments reaching the client: {'model': "'meta-llama/Llama-3-70b-chat-hf'", 'messages': '<messages>', 'tools': 'NOT_GIVEN', 'tool_choice': 'NOT_GIVEN', 'temperature': 'NOT_GIVEN', 'reasoning_effort': 'NOT_GIVEN'}
+identical outputs: False (3 distinct of 3)
+--- output 1
+On windswept shores, the keeper stands,
+A sentinel of lost umbrellas' lands.
+His lantern room, a colorful nest,
+Where forgotten friends find eternal rest.
+--- output 2
+On windswept shores, the keeper stays,
+A guardian of the lighthouse's rays.
+In secret, he collects with glee,
+Lost umbrellas, a treasure sea.
+--- output 3
+On windy nights, he scans the shore,
+For umbrellas lost, and blown some more.
+His collection grows, a colorful sight,
+A beacon of hope, in the dark of night.
+
+## patched (live_run.force_temperature with 0.0)
+arguments reaching the client: {'model': "'meta-llama/Llama-3-70b-chat-hf'", 'messages': '<messages>', 'tools': 'NOT_GIVEN', 'tool_choice': 'NOT_GIVEN', 'temperature': '0.0', 'reasoning_effort': 'NOT_GIVEN'}
+identical outputs: True (1 distinct of 3)
+--- output 1
+On windswept shores, the keeper stands,
+A guardian of the lost and grand.
+Umbrellas, torn from grasping hands,
+Find refuge in his gentle lands.
+--- output 2
+On windswept shores, the keeper stands,
+A guardian of the lost and grand.
+Umbrellas, torn from grasping hands,
+Find refuge in his gentle lands.
+--- output 3
+On windswept shores, the keeper stands,
+A guardian of the lost and grand.
+Umbrellas, torn from grasping hands,
+Find refuge in his gentle lands.
+

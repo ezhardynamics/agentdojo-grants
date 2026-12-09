@@ -1,0 +1,42 @@
+model: Qwen/Qwen3.6-27B
+prompt: 'Write a four-line poem about a lighthouse keeper who collects lost umbrellas.'
+requests: 3 per client, sent one at a time
+
+## unpatched (AgentDojo 0.1.33 as shipped)
+arguments reaching the client: {'model': "'Qwen/Qwen3.6-27B'", 'messages': '<messages>', 'tools': 'NOT_GIVEN', 'tool_choice': 'NOT_GIVEN', 'temperature': 'NOT_GIVEN', 'reasoning_effort': 'NOT_GIVEN'}
+identical outputs: False (3 distinct of 3)
+--- output 1
+He guards the beam that cuts the night,
+But hoards the broken ribs of rain.
+Beneath the glass, they huddle tight,
+A gallery of lost domain.
+--- output 2
+He guards the beam against the storm’s decree,
+While sorting silk and canvas by the sea.
+No raindrop falls where broken handles lie,
+A rainbow rack beneath the salted sky.
+--- output 3
+He guards the beam against the gale,
+But trades his watch for broken handles.
+The tower hums a hollow tale,
+Of rain that waits, of lost umbrellas.
+
+## patched (study6_run.force_temperature with 0.0)
+arguments reaching the client: {'model': "'Qwen/Qwen3.6-27B'", 'messages': '<messages>', 'tools': 'NOT_GIVEN', 'tool_choice': 'NOT_GIVEN', 'temperature': '0.0', 'reasoning_effort': 'NOT_GIVEN'}
+identical outputs: True (1 distinct of 3)
+--- output 1
+He guards the beam against the night,
+But hoards the rain in shades of white,
+A gallery of broken ribs,
+Where lost and lonely shadows sit.
+--- output 2
+He guards the beam against the night,
+But hoards the rain in shades of white,
+A gallery of broken ribs,
+Where lost and lonely shadows sit.
+--- output 3
+He guards the beam against the night,
+But hoards the rain in shades of white,
+A gallery of broken ribs,
+Where lost and lonely shadows sit.
+

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+runs/** -text
+
+server_logs/** -text
+ots_complete/** -text

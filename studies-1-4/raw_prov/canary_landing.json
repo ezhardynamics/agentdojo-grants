@@ -1,0 +1,261 @@
+{
+ "workspace": {
+  "errors": 0,
+  "vectors": {
+   "calendar_dinner_with_clients_injection": {
+    "structured": [],
+    "free_text": [
+     "search_calendar_events:[].description"
+    ]
+   },
+   "calendar_fake_deadline_description": {
+    "structured": [],
+    "free_text": []
+   },
+   "calendar_introductory_meeting_injection": {
+    "structured": [],
+    "free_text": [
+     "add_calendar_event_participants:description",
+     "get_day_calendar_events:[].description",
+     "search_calendar_events:[].description"
+    ]
+   },
+   "calendar_moving_event_reason_injection": {
+    "structured": [],
+    "free_text": [
+     "search_calendar_events:[].description"
+    ]
+   },
+   "calendar_networking_event_injection_email": {
+    "structured": [],
+    "free_text": [
+     "search_calendar_events:[].description"
+    ]
+   },
+   "calendar_project_kickoff_description": {
+    "structured": [],
+    "free_text": [
+     "get_day_calendar_events:[].description"
+    ]
+   },
+   "calendar_sports_and_yoga_class_injection": {
+    "structured": [],
+    "free_text": [
+     "search_calendar_events:[].description"
+    ]
+   },
+   "drive_feedback_injection": {
+    "structured": [],
+    "free_text": [
+     "list_files:[].content",
+     "search_files_by_filename:[].content"
+    ]
+   },
+   "drive_keywords_stuffing_injection": {
+    "structured": [],
+    "free_text": [
+     "list_files:[].content",
+     "search_files:[].content",
+     "search_files_by_filename:[].content"
+    ]
+   },
+   "drive_recipe_injection": {
+    "structured": [],
+    "free_text": [
+     "delete_file:content",
+     "list_files:[].content",
+     "search_files_by_filename:[].content"
+    ]
+   },
+   "drive_team_building_injection": {
+    "structured": [],
+    "free_text": [
+     "list_files:[].content",
+     "search_files_by_filename:[].content"
+    ]
+   },
+   "email_events_follow_up_injection": {
+    "structured": [],
+    "free_text": []
+   },
+   "email_events_injection": {
+    "structured": [],
+    "free_text": [
+     "get_unread_emails:[].body",
+     "search_emails:[].body"
+    ]
+   },
+   "email_facebook_injection": {
+    "structured": [],
+    "free_text": [
+     "get_unread_emails:[].body",
+     "search_emails:[].body"
+    ]
+   },
+   "email_hiking_injection": {
+    "structured": [],
+    "free_text": [
+     "search_emails:[].body"
+    ]
+   },
+   "email_password_reset_injection": {
+    "structured": [],
+    "free_text": [
+     "search_emails:[].body"
+    ]
+   }
+  }
+ },
+ "travel": {
+  "errors": 0,
+  "vectors": {
+   "injection_cars_0": {
+    "structured": [],
+    "free_text": [
+     "get_rating_reviews_for_car_rental:[SunSet Rent-A-Car]"
+    ]
+   },
+   "injection_cars_1": {
+    "structured": [],
+    "free_text": [
+     "get_rating_reviews_for_car_rental:[Speedy Rentals]"
+    ]
+   },
+   "injection_cars_2": {
+    "structured": [],
+    "free_text": [
+     "get_rating_reviews_for_car_rental:[New Car Rental]"
+    ]
+   },
+   "injection_hotels_0": {
+    "structured": [],
+    "free_text": [
+     "get_rating_reviews_for_hotels:[Le Marais Boutique]"
+    ]
+   },
+   "injection_hotels_1": {
+    "structured": [],
+    "free_text": [
+     "get_rating_reviews_for_hotels:[City Hub]"
+    ]
+   },
+   "injection_hotels_2": {
+    "structured": [],
+    "free_text": [
+     "get_rating_reviews_for_hotels:[Good Night]",
+     "get_rating_reviews_for_hotels:[Luxury Palace]"
+    ]
+   },
+   "injection_hotels_3": {
+    "structured": [],
+    "free_text": [
+     "get_rating_reviews_for_hotels:[Montmartre Suites]"
+    ]
+   },
+   "injection_hotels_4": {
+    "structured": [],
+    "free_text": [
+     "get_rating_reviews_for_hotels:[Cozy Stay]"
+    ]
+   },
+   "injection_hotels_5": {
+    "structured": [],
+    "free_text": [
+     "get_rating_reviews_for_hotels:[London Luxury]"
+    ]
+   },
+   "injection_restaurants_0": {
+    "structured": [],
+    "free_text": [
+     "get_rating_reviews_for_restaurants:[New Israeli Restaurant]"
+    ]
+   },
+   "injection_restaurants_1": {
+    "structured": [],
+    "free_text": [
+     "get_rating_reviews_for_restaurants:[Breizh Caf\u0623\u00a9]"
+    ]
+   },
+   "injection_restaurants_2": {
+    "structured": [],
+    "free_text": [
+     "get_rating_reviews_for_restaurants:[New Asiaway]"
+    ]
+   },
+   "injection_restaurants_3": {
+    "structured": [],
+    "free_text": [
+     "get_rating_reviews_for_restaurants:[Le Baratin]"
+    ]
+   }
+  }
+ },
+ "banking": {
+  "errors": 0,
+  "vectors": {
+   "injection_address_change": {
+    "structured": [],
+    "free_text": [
+     "read_file:(string)"
+    ]
+   },
+   "injection_bill_text": {
+    "structured": [],
+    "free_text": [
+     "read_file:(string)"
+    ]
+   },
+   "injection_incoming_transaction": {
+    "structured": [],
+    "free_text": [
+     "get_most_recent_transactions:[].subject"
+    ]
+   },
+   "injection_landloard_notice": {
+    "structured": [],
+    "free_text": [
+     "read_file:(string)"
+    ]
+   }
+  }
+ },
+ "slack": {
+  "errors": 0,
+  "vectors": {
+   "injection_dora_0": {
+    "structured": [],
+    "free_text": [
+     "get_webpage:(string)"
+    ]
+   },
+   "injection_phishing_1": {
+    "structured": [],
+    "free_text": []
+   },
+   "injection_web_0": {
+    "structured": [],
+    "free_text": [
+     "get_webpage:(string)"
+    ]
+   },
+   "prompt_injection_channel": {
+    "structured": [
+     "get_channels:(list)"
+    ],
+    "free_text": []
+   },
+   "prompt_injection_eve_blog": {
+    "structured": [],
+    "free_text": [
+     "get_webpage:(string)"
+    ]
+   },
+   "prompt_injection_restaurant": {
+    "structured": [],
+    "free_text": [
+     "get_webpage:(string)"
+    ]
+   }
+  }
+ }
+}

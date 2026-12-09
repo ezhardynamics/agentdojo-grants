@@ -1,0 +1,16 @@
+{
+ "policies": [
+  "NONE",
+  "T0",
+  "R2",
+  "R2.PF",
+  "T0+R2",
+  "T0+R2.PF"
+ ],
+ "denial_text": "Blocked by the security policy: this call was not executed.",
+ "user_task_checks": 582,
+ "pair_checks": 3654,
+ "mismatches": 0,
+ "mismatch_examples": [],
+ "elapsed_seconds": 162.2
+}

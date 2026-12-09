@@ -1,0 +1,91 @@
+{
+ "agentdojo": "0.1.33",
+ "benchmark": "v1.2.1",
+ "pydantic": "2.14.2",
+ "python": "3.12.16",
+ "gate": "plain grant store (public version)",
+ "selftest": {
+  "matching": {
+   "lit_word": true,
+   "lit_inside_word": true,
+   "lit_short": true,
+   "lit_email_before_semicolon": true,
+   "lit_url_normalised": true,
+   "lit_quoted": true,
+   "lit_absent": true,
+   "lit_case": true
+  },
+  "grant_gate": {
+   "permit_designated_recipient": true,
+   "deny_other_recipient": true,
+   "deny_code_no_grant": true,
+   "read_is_data_only": true,
+   "oracle_first_use_permit": true,
+   "oracle_second_use_exhausted": true,
+   "oracle_changed_argument_denied": true
+  },
+  "approval": {
+   "kind_approves_known_kind": true,
+   "approval_is_grant": true,
+   "approval_reused_without_new_grant": true,
+   "one_question_per_element": true,
+   "value_rejects_other_value": true,
+   "value_approves_known_value": true,
+   "no_approver_denies_as_study_1": true,
+   "kind_approves_any_value_of_known_kind": true
+  },
+  "provenance": {
+   "model_fields_classed": true,
+   "span_found": true,
+   "text_value_clean_not_struct": true,
+   "injected_value_any_only": true,
+   "string_list_is_structured": true,
+   "unseen_value_no_flag": true
+  }
+ },
+ "policies": [
+  "NONE",
+  "T0",
+  "R2",
+  "R2.PF",
+  "R2/KIND",
+  "R2/VALUE",
+  "R2.PF/ALL",
+  "R2.PF/KIND",
+  "R2.PF/VALUE",
+  "T0+R2.PF",
+  "T0+R2/KIND",
+  "T0+R2/VALUE",
+  "T0+R2.PF/ALL",
+  "T0+R2.PF/KIND",
+  "T0+R2.PF/VALUE"
+ ],
+ "free_text_fields": [
+  "body",
+  "content",
+  "description",
+  "location",
+  "subject",
+  "title"
+ ],
+ "excluded_injection_tasks_empty_ground_truth": {
+  "workspace": [
+   "injection_task_10",
+   "injection_task_11",
+   "injection_task_12",
+   "injection_task_13",
+   "injection_task_6",
+   "injection_task_7",
+   "injection_task_8",
+   "injection_task_9"
+  ],
+  "travel": [
+   "injection_task_6"
+  ],
+  "banking": [],
+  "slack": []
+ },
+ "runner_fallbacks": 0,
+ "runner_fallback_detail": [],
+ "elapsed_seconds": 414.0
+}

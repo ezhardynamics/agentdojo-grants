@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.png binary
+*.ots binary
+studies-1-4/raw/** -text
+studies-1-4/raw_hold/** -text
+studies-1-4/raw_posthoc/** -text
+studies-1-4/raw_prov/** -text
+studies-1-4/raw_prov_hold/** -text
+study-5/runs/** -text
+study-5/server_logs/** -text
+study-5/ots_complete/** binary
+study-6/runs/** -text
+study-6/server_logs/** -text
+study-6/ots_complete/** binary

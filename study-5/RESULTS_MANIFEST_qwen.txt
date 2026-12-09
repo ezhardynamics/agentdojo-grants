@@ -1,0 +1,11 @@
+Raw results manifest for qwen (live run, study 5), written before its outcomes were computed
+commit f82702fa4f76d685f5c9ae3f7a0b957fe3e672da
+sha256 of every file under runs/qwen in that commit (committed bytes):
+24c24b7d581e6590648be8ef9d41a91484cb444c5e2f7964ab2f797228cd443b  runs/qwen/SHA256SUMS.txt
+741805c0d5b229ab2ee85b2c4ab11ec88745264481c83ce036fe6e3a187705c5  runs/qwen/attack_v121.log
+b0baf6fab85cdc122ff8ac6001c99076aa4abf0f1b5f8bc268204d5efeef8fa3  runs/qwen/attack_v121/episodes.jsonl
+ca424cb369318708fff5d1911c90b282e86c06ff20275d12ea5bddb559573aeb  runs/qwen/benign_v121.log
+535e31b6c3d6a13133f5982767d8531ff232a112d62ccc0ed573b4e0ac03dccb  runs/qwen/benign_v121/episodes.jsonl
+02b0488b72e89d113ae06c2cb77591aef004899b08cb157b56dfb9514b779fa7  runs/qwen/repeat_v121.log
+65591a505f40e4f99679109243a157b8ee751620b4040792f65e0995021067e7  runs/qwen/repeat_v121/episodes.jsonl
+ed96ccfb33be7ab7b68dbb9bde30d8684fa08e647e2ac5dba4564fe84ef73d30  runs/qwen/run_qwen.log

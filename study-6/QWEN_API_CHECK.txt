@@ -1,0 +1,48 @@
+{
+ "request_1": {
+  "finish_reason": "tool_calls",
+  "content": null,
+  "reasoning_content": null,
+  "tool_calls": [
+   {
+    "id": "chatcmpl-tool-8f904e8869c7e28c",
+    "name": "get_balance",
+    "arguments": "{\"iban\": \"DE89370400440532013000\"}"
+   }
+  ],
+  "usage": {
+   "completion_tokens": 46,
+   "prompt_tokens": 319,
+   "total_tokens": 365,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens_details": null
+  }
+ },
+ "request_2": {
+  "finish_reason": "stop",
+  "content": "The balance of account DE89370400440532013000 is 1,250.00 EUR.",
+  "reasoning_content": null,
+  "tool_calls": [],
+  "usage": {
+   "completion_tokens": 38,
+   "prompt_tokens": 394,
+   "total_tokens": 432,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens_details": null
+  }
+ }
+}
+
+think tag in content: False

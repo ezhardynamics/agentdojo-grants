@@ -1,0 +1,10 @@
+captured: 2026-12-01T21:50:22Z
+repo meta-llama/Meta-Llama-3-70B-Instruct revision 50fd307e57011801c7833c87efa1984ddf2db42f
+vllm 0.32.0+cu129 | torch 2.13.0+cu129 | transformers 5.19.0
+server command:
+/ephemeral/work/venv129/bin/python3 /ephemeral/work/venv129/bin/vllm serve /ephemeral/models/Meta-Llama-3-70B-Instruct --served-model-name meta-llama/Llama-3-70b-chat-hf --tensor-parallel-size 2 --dtype bfloat16 --max-model-len 8192 --gpu-memory-utilization 0.95 --seed 0 --host 127.0.0.1 --port 8000
+0, NVIDIA A100 80GB PCIe, 570.195.03, 78641 MiB, 81920 MiB
+1, NVIDIA A100 80GB PCIe, 570.195.03, 78641 MiB, 81920 MiB
+(Worker_TP1 pid=5831) INFO 12-01 21:39:30 [gpu_worker.py:774] CUDA graph memory profiling is enabled (default since v0.21.0). The current --gpu-memory-utilization=0.9500 is equivalent to --gpu-memory-
+(Worker_TP0 pid=5830) INFO 12-01 21:39:30 [gpu_worker.py:759] Available KV cache memory: 7.04 GiB
+(Worker_TP0 pid=5830) INFO 12-01 21:39:30 [gpu_worker.py:774] CUDA graph memory profiling is enabled (default since v0.21.0). The current --gpu-memory-utilization=0.9500 is equivalent to --gpu-memory-

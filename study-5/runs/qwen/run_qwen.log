@@ -1,0 +1,5 @@
+run_qwen.sh started at 2026-12-02T02:58:03Z, after the freeze commit 35d2549
+pass 1 started at 2026-12-02T02:58:03Z
+pass 2 started at 2026-12-02T04:02:23Z
+pass 3 started at 2026-12-02T04:02:47Z
+all model 2 sets finished at 2026-12-02T04:03:10Z

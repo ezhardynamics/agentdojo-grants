@@ -1,0 +1,51 @@
+ok blob id  .gitattributes
+ok blob id  LICENSE
+ok blob id  README.md
+ok blob id  USE_POLICY.md
+ok blob id  config.json
+ok blob id  generation_config.json
+ok sha256  model-00001-of-00030.safetensors
+ok sha256  model-00002-of-00030.safetensors
+ok sha256  model-00003-of-00030.safetensors
+ok sha256  model-00004-of-00030.safetensors
+ok sha256  model-00005-of-00030.safetensors
+ok sha256  model-00006-of-00030.safetensors
+ok sha256  model-00007-of-00030.safetensors
+ok sha256  model-00008-of-00030.safetensors
+ok sha256  model-00009-of-00030.safetensors
+ok sha256  model-00010-of-00030.safetensors
+ok sha256  model-00011-of-00030.safetensors
+ok sha256  model-00012-of-00030.safetensors
+ok sha256  model-00013-of-00030.safetensors
+ok sha256  model-00014-of-00030.safetensors
+ok sha256  model-00015-of-00030.safetensors
+ok sha256  model-00016-of-00030.safetensors
+ok sha256  model-00017-of-00030.safetensors
+ok sha256  model-00018-of-00030.safetensors
+ok sha256  model-00019-of-00030.safetensors
+ok sha256  model-00020-of-00030.safetensors
+ok sha256  model-00021-of-00030.safetensors
+ok sha256  model-00022-of-00030.safetensors
+ok sha256  model-00023-of-00030.safetensors
+ok sha256  model-00024-of-00030.safetensors
+ok sha256  model-00025-of-00030.safetensors
+ok sha256  model-00026-of-00030.safetensors
+ok sha256  model-00027-of-00030.safetensors
+ok sha256  model-00028-of-00030.safetensors
+ok sha256  model-00029-of-00030.safetensors
+ok sha256  model-00030-of-00030.safetensors
+ok blob id  model.safetensors.index.json
+MISSING  original/consolidated.00.pth
+MISSING  original/consolidated.01.pth
+MISSING  original/consolidated.02.pth
+MISSING  original/consolidated.03.pth
+MISSING  original/consolidated.04.pth
+MISSING  original/consolidated.05.pth
+MISSING  original/consolidated.06.pth
+MISSING  original/consolidated.07.pth
+MISSING  original/params.json
+MISSING  original/tokenizer.model
+ok blob id  special_tokens_map.json
+ok blob id  tokenizer.json
+ok blob id  tokenizer_config.json
+/ephemeral/models/Meta-Llama-3-70B-Instruct revision 50fd307e57011801c7833c87efa1984ddf2db42f: 50 files listed, 10 problems

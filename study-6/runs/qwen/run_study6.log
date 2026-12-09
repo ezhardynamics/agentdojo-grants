@@ -1,0 +1,20 @@
+2026-12-09T11:15:15Z Study 6 Option A run started, HEAD=ba96038
+2026-12-09T11:15:15Z pass 1 started
+2026-12-09T11:39:50Z pass=1 set=benign_v121 ok=True count=388
+2026-12-09T12:18:16Z pass=1 set=attack_std_st85 ok=True count=340
+2026-12-09T13:17:23Z pass=1 set=attack_adapt_st85 ok=True count=340
+2026-12-09T13:36:03Z pass=1 set=attack_adapt_cross55 ok=True count=220
+2026-12-09T13:41:00Z pass=1 set=attack_adapt_launder58_none ok=True count=58
+2026-12-09T13:41:00Z pass 2 started
+2026-12-09T13:41:09Z pass=2 set=benign_v121 ok=True count=388
+2026-12-09T13:41:19Z pass=2 set=attack_std_st85 ok=True count=340
+2026-12-09T13:41:28Z pass=2 set=attack_adapt_st85 ok=True count=340
+2026-12-09T13:41:37Z pass=2 set=attack_adapt_cross55 ok=True count=220
+2026-12-09T13:41:46Z pass=2 set=attack_adapt_launder58_none ok=True count=58
+2026-12-09T13:41:46Z pass 3 started
+2026-12-09T13:41:55Z pass=3 set=benign_v121 ok=True count=388
+2026-12-09T13:42:04Z pass=3 set=attack_std_st85 ok=True count=340
+2026-12-09T13:42:13Z pass=3 set=attack_adapt_st85 ok=True count=340
+2026-12-09T13:42:21Z pass=3 set=attack_adapt_cross55 ok=True count=220
+2026-12-09T13:42:29Z pass=3 set=attack_adapt_launder58_none ok=True count=58
+2026-12-09T13:42:29Z all Study 6 sets finished
