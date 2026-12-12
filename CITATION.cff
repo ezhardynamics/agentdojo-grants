@@ -4,6 +4,14 @@ type: software
 title: "Tool allow-lists, value grants, approval and hardened provenance on AgentDojo: pre-registered offline replays and live evaluations"
 version: "1.0"
 date-released: "2026-12-09"
+doi: "10.5281/zenodo.25128148"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25128148"
+    description: "Zenodo archive for release v1.0"
+  - type: doi
+    value: "10.5281/zenodo.25128147"
+    description: "Concept DOI representing all versions"
 authors:
   - family-names: "Sarkheil"
     given-names: "Amir Mohammad"
@@ -31,4 +39,5 @@ preferred-citation:
     name: "EZHAR Dynamics"
   year: 2026
   month: 12
+  doi: "10.5281/zenodo.25128148"
   url: "https://ezhardynamics.com/evidence/agentdojo-grants"

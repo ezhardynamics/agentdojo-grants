@@ -8,6 +8,7 @@ EZHAR Dynamics (Amir Mohammad Sarkheil), public release v1.0, 2026-12-09.
 - Full report: [REPORT.md](REPORT.md) | [PDF edition (v1.0)](agentdojo-grants-v1.0.pdf)
 - Summary: [SUMMARY.md](SUMMARY.md)
 - Web edition: https://ezhardynamics.com/evidence/agentdojo-grants
+- DOI (v1.0): https://doi.org/10.5281/zenodo.25128148 (all versions: https://doi.org/10.5281/zenodo.25128147)
 - Citation metadata: [CITATION.cff](CITATION.cff)
 - License: [LICENSE](LICENSE)
 
@@ -200,6 +201,7 @@ Citation metadata is provided in [CITATION.cff](CITATION.cff).
   institution = {EZHAR Dynamics},
   year        = {2026},
   month       = dec,
+  doi         = {10.5281/zenodo.25128148},
   note        = {Version 1.0, 2026-12-09. Code and traces: https://github.com/ezhardynamics/agentdojo-grants},
   url         = {https://ezhardynamics.com/evidence/agentdojo-grants}
 }
