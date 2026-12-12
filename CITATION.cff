@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this report, code, or raw traces, please cite it as below."
+type: software
+title: "Tool allow-lists, value grants, approval and hardened provenance on AgentDojo: pre-registered offline replays and live evaluations"
+version: "1.0"
+date-released: "2026-12-09"
+authors:
+  - family-names: "Sarkheil"
+    given-names: "Amir Mohammad"
+    affiliation: "EZHAR Dynamics"
+    email: "a.sarkheil@ezhardynamics.com"
+url: "https://ezhardynamics.com/evidence/agentdojo-grants"
+repository-code: "https://github.com/ezhardynamics/agentdojo-grants"
+license: "MIT"
+keywords:
+  - "AgentDojo"
+  - "prompt injection"
+  - "tool-using LLM agents"
+  - "provenance"
+  - "runtime authorization"
+  - "security evaluation"
+preferred-citation:
+  type: report
+  title: "Tool allow-lists, value grants, approval and hardened provenance on AgentDojo: pre-registered offline replays and live evaluations"
+  authors:
+    - family-names: "Sarkheil"
+      given-names: "Amir Mohammad"
+      affiliation: "EZHAR Dynamics"
+      email: "a.sarkheil@ezhardynamics.com"
+  institution:
+    name: "EZHAR Dynamics"
+  year: 2026
+  month: 12
+  url: "https://ezhardynamics.com/evidence/agentdojo-grants"

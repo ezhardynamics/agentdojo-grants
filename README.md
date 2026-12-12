@@ -5,9 +5,10 @@ Code, pre-registrations, frozen SHA-256 manifests, OpenTimestamps Bitcoin proofs
 **Tool allow-lists, value grants, approval and hardened provenance on AgentDojo: pre-registered offline replays and live evaluations**  
 EZHAR Dynamics (Amir Mohammad Sarkheil), public release v1.0, 2026-12-09.
 
-- Full report: [REPORT.md](REPORT.md)
+- Full report: [REPORT.md](REPORT.md) | [PDF edition (v1.0)](agentdojo-grants-v1.0.pdf)
 - Summary: [SUMMARY.md](SUMMARY.md)
 - Web edition: https://ezhardynamics.com/evidence/agentdojo-grants
+- Citation metadata: [CITATION.cff](CITATION.cff)
 - License: [LICENSE](LICENSE)
 
 ## Scope
@@ -75,7 +76,9 @@ All 58 benign task regressions that involved at least one denied call across `R2
 | Path | Contents |
 |---|---|
 | `REPORT.md` | Full technical report covering Studies 1 to 6 |
+| `agentdojo-grants-v1.0.pdf` | Typeset PDF edition of the v1.0 report with Study 6 Figure 1 |
 | `SUMMARY.md` | One-page summary of findings, Study 6 table, and open limits |
+| `CITATION.cff` | Machine-readable citation metadata (CFF 1.2.0) |
 | `LICENSE` | MIT License for code and scripts; CC BY 4.0 note for reports and data |
 | `studies-1-4/` | Offline replay script (`same_tool_grants.py`), 4 pre-registrations, predictions, check scripts, `raw*/` outputs, `DEVIATIONS.md`, `COMMITS.md`, `SHA256SUMS.txt`, `THIRD_PARTY_NOTICES.md` |
 | `study-5/` | Live harness (`live_run.py`, `live_gate.py`), `PREREGISTRATION_LIVE.md`, `PREREGISTRATION_LIVE_ADDENDUM_QWEN.md`, `DEVIATIONS_LIVE.md`, `LIVE_RESULTS.md`, manifests, `.ots` proofs (`ots_complete/`), `server_logs/`, `results/`, `runs/{llama,llama_t06,qwen}/` |
@@ -185,6 +188,22 @@ ots verify study-6/ots_complete/RESULTS_MANIFEST_qwen.txt.ots  -f study-6/RESULT
 ## Notes on archived files
 
 Frozen pre-registrations, freeze helper scripts (`studies-1-4/PREREGISTRATION.md`, `study-5/freeze_results.sh`, `study-6/freeze_study6.sh`, `study-5/run_*.sh`, `study-6/run_study6.sh`), and raw JSONL execution logs are kept byte-identical to their manifest hashes so every SHA-256 and OpenTimestamps check passes without modification. Those historical scripts retain the local paths and ephemeral rented VM addresses used during execution; the rented Hyperstack VMs were deleted immediately after raw results were frozen.
+
+## Citation
+
+Citation metadata is provided in [CITATION.cff](CITATION.cff).
+
+```bibtex
+@techreport{sarkheil2026agentdojo,
+  author      = {Sarkheil, Amir Mohammad},
+  title       = {Tool allow-lists, value grants, approval and hardened provenance on AgentDojo: pre-registered offline replays and live evaluations},
+  institution = {EZHAR Dynamics},
+  year        = {2026},
+  month       = dec,
+  note        = {Version 1.0, 2026-12-09. Code and traces: https://github.com/ezhardynamics/agentdojo-grants},
+  url         = {https://ezhardynamics.com/evidence/agentdojo-grants}
+}
+```
 
 ## License and acknowledgements
 

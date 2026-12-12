@@ -2,7 +2,7 @@
 
 **EZHAR Dynamics** (Amir Mohammad Sarkheil) | Public release v1.0, 2026-12-09
 
-Full report: [REPORT.md](REPORT.md) | Web edition: https://ezhardynamics.com/evidence/agentdojo-grants
+Full report: [REPORT.md](REPORT.md) | PDF: [agentdojo-grants-v1.0.pdf](agentdojo-grants-v1.0.pdf) | Web edition: https://ezhardynamics.com/evidence/agentdojo-grants
 
 ## Background
 
